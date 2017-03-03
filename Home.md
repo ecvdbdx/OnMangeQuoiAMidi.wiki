@@ -1,3 +1,3 @@
 ## Sommaire
 
-- [Parcours utilisateur](Parcours-utilisateur.md)
+- [Parcours utilisateur](Parcours-utilisateur)
